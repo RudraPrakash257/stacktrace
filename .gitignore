@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+logs/
+server/uploads/
+
+# Old local request files
+server/requests.http
+server/test-m1.js
+server/.postman/
+server/postman/
